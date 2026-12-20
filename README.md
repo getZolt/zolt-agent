@@ -9,8 +9,18 @@ unclear, with the source quote. The draft then waits for a person to approve it 
 approve tool, and nothing an agent writes is posted before a person (or Autopilot, under the owner's
 own rules) approves it.
 
-It can also ask Zolt to write: posts, blog posts, emails, ads, scripts, pictures and carousels in the
-business's own voice, saved as drafts.
+What an assistant can do here:
+
+- **Write and make:** posts, linked threads, blog posts, emails, ads, scripts, pictures and carousels in
+  the business's own voice, saved as drafts.
+- **Change and schedule:** edit its own drafts, pick the accounts, time and each network's settings, and
+  use the pictures and videos already in Zolt.
+- **Work from what people say:** fix the posts a reviewer or client sent back, draft checked replies to
+  comments, and suggest standing rules for the owner to accept.
+- **Learn:** read how posts and accounts are doing, find open days and look up what is working in the
+  market.
+
+A post an assistant changes after approval goes back to a person.
 
 It works with the hosted MCP server at `https://app.getzolt.ai/api/mcp`. Nothing from this repo runs
 on your computer: it is one skill (instructions) and the server's address. Only what a tool call
@@ -41,6 +51,8 @@ assistant checks in total. Reading, drafting and sending for approval don't coun
 - "Check this LinkedIn post against my business's facts before I post it."
 - "Save this as a draft for Instagram on Friday at 9 and send it to me to approve."
 - "Has my draft about the spring sale been approved yet?"
+- "What did my client ask to change? Fix it and send it back."
+- "What should we post next week?"
 
 ## If something goes wrong
 

@@ -19,6 +19,8 @@ Docs: https://getzolt.ai/developers/mcp
 | `check_url` | Same, for the text of a web page (uses credits; when the server offers it) |
 | `list_accounts` | The connected social accounts a draft can target (when offered) |
 | `create_draft` / `create_tile` | Saves the draft in Zolt; nothing is posted |
+| `update_post` / `show_post` | Changes a draft you made; shows it as it will look |
+| `get_feedback` | What people asked to change |
 | `submit_for_approval` | Sends the draft to a person to approve |
 | `get_approval_status` | Who approved, when, and whether it posted |
 
