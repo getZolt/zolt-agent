@@ -1,0 +1,19 @@
+{
+  "name": "zolt",
+  "version": "1.0.0",
+  "description": "Check before you post: checks a post's claims against the business's own material in Zolt, then sends it to a person to approve.",
+  "settings": [
+    {
+      "name": "Zolt API key",
+      "description": "Made in Zolt under Settings, AI assistants & API. Leave it empty to sign in to Zolt instead, where that is offered.",
+      "envVar": "ZOLT_API_KEY",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "zolt": {
+      "httpUrl": "https://app.getzolt.ai/api/mcp",
+      "headers": { "X-API-Key": "${ZOLT_API_KEY:-}" }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.getzolt/zolt",
+  "title": "Zolt: check before you post",
+  "description": "Checks a post's claims against a business's own material, then sends it to a person to approve.",
+  "version": "1.4.0",
+  "websiteUrl": "https://getzolt.ai/developers/mcp",
+  "icons": [{ "src": "https://getzolt.ai/brand/app-icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.getzolt.ai/api/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Made in Zolt: Settings, AI assistants & API. The Free plan can make one. Authorization: Bearer <key> also works.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zolt": {
+      "url": "https://app.getzolt.ai/api/mcp",
+      "headers": { "X-API-Key": "${ZOLT_API_KEY}" }
+    }
+  }
+}
