@@ -4,8 +4,7 @@
 - **With a key:** made in Zolt under Settings, AI assistants & API. It is shown once. Keep it in your
   client's own setting for secrets or in an environment variable named `ZOLT_API_KEY`, never in a file
   you commit. Send it as `X-API-Key: <key>` or `Authorization: Bearer <key>`. Both work.
-- **By signing in:** where Zolt's sign-in is offered, add the URL with no key and sign in to Zolt as
-  the business's owner.
+- **By signing in:** add the URL with no key and sign in to Zolt as the business's owner.
 - **Plan:** every plan can connect. Free needs no card and includes 10 assistant checks in total.
 
 Docs: https://getzolt.ai/developers/mcp

@@ -1,7 +1,7 @@
 {
   "name": "zolt",
   "displayName": "Zolt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check before you post: checks every claim in a post against the business's own material in Zolt, then sends it to a person to approve. Agents can check, draft and submit; only a person approves.",
   "author": { "name": "Zolt AI", "email": "support@getzolt.ai", "url": "https://getzolt.ai" },
   "homepage": "https://getzolt.ai/developers/mcp",
@@ -16,7 +16,7 @@
     "zolt_api_key": {
       "type": "string",
       "title": "Zolt API key",
-      "description": "Made in Zolt under Settings, AI assistants & API. Leave it empty to sign in to Zolt instead, where that is offered.",
+      "description": "Made in Zolt under Settings, AI assistants & API. Leave it empty to sign in to Zolt instead.",
       "sensitive": true,
       "required": false,
       "default": ""

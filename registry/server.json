@@ -13,8 +13,8 @@
       "headers": [
         {
           "name": "X-API-Key",
-          "description": "Made in Zolt: Settings, AI assistants & API. The Free plan can make one. Authorization: Bearer <key> also works.",
-          "isRequired": true,
+          "description": "Optional: leave it out to sign in to Zolt. Or make a key in Settings, AI assistants & API.",
+          "isRequired": false,
           "isSecret": true
         }
       ]

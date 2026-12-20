@@ -21,16 +21,16 @@ sends, such as the draft's text, goes to Zolt.
 You need a Zolt account. The Free plan can connect an assistant with no card and includes 10
 assistant checks in total. Reading, drafting and sending for approval don't count towards them.
 
-- **With an API key.** In Zolt, open Settings, then AI assistants & API, and make a key. It is shown
-  once. Never commit it.
-- **By signing in, with no key,** where Zolt's sign-in is offered. Add the server address above as a
-  custom connector in your assistant and sign in to Zolt as the business's owner.
+- **By signing in, with no key.** Add the server address above as a custom connector in your assistant
+  and sign in to Zolt as the business's owner.
+- **With an API key,** for assistants and scripts that can't sign in. In Zolt, open Settings, then AI
+  assistants & API, and make a key. It is shown once. Never commit it.
 
 ## Install
 
 | Where | How |
 |---|---|
-| Claude Code, plugin | `/plugin marketplace add getzolt/zolt-agent`, then `/plugin install zolt@zolt-agent`. It asks for your key and keeps it in Claude Code's credential store. |
+| Claude Code, plugin | `/plugin marketplace add getzolt/zolt-agent`, then `/plugin install zolt@zolt-agent`. Leave the key empty and run `/mcp` to sign in, or enter a key; Claude Code keeps it in its credential store. |
 | Claude Code, server only | Set `ZOLT_API_KEY`, then `claude mcp add --transport http zolt https://app.getzolt.ai/api/mcp --header "X-API-Key: ${ZOLT_API_KEY}"` |
 | Gemini CLI | `gemini extensions install https://github.com/getzolt/zolt-agent`. It asks for your key. |
 | The skill only | `npx skills add getzolt/zolt-agent` |
