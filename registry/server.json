@@ -3,7 +3,7 @@
   "name": "ai.getzolt/zolt",
   "title": "Zolt: fact-check social posts before they go out",
   "description": "Check posts against a business's own facts before they go out. Write, schedule and post them too.",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "websiteUrl": "https://getzolt.ai/developers/mcp",
   "icons": [
     {
